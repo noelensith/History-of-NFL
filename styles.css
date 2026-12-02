@@ -1,0 +1,343 @@
+/* General Page Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b111d;
+    color: #ffffff;
+}
+
+/* Website Header */
+header {
+    background: linear-gradient(135deg, #071b36, #013369);
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #D50A0A;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 2px 3px 6px black;
+}
+
+header p {
+    color: #b5c7df;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+/* Navigation Menu */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #081526;
+    border-bottom: 1px solid #30425c;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #c3ccda;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    padding: 18px 35px;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #182b44;
+    border-bottom: 3px solid #D50A0A;
+}
+
+/* Stadium Banner */
+.banner {
+    background-image: linear-gradient(rgba(0, 10, 25, 0.5),
+            rgba(0, 10, 25, 0.9)), url("images/stadium.jpg");
+
+    background-color: #101820;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px 20px;
+    border-bottom: 4px solid #D50A0A;
+}
+
+.banner h2 {
+    font-size: 52px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 15px 0;
+    text-shadow: 3px 4px 8px black;
+}
+
+.banner p {
+    color: #c6d2e3;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+/* Main Content */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+main section {
+    background: linear-gradient(145deg, #182b44, #101a2b);
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #30425c;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+main section:hover {
+    transform: translateY(-4px);
+    border-color: #D50A0A;
+}
+
+main h2 {
+    text-transform: uppercase;
+    font-size: 26px;
+    letter-spacing: 1px;
+    border-left: 5px solid #D50A0A;
+    padding-left: 15px;
+}
+
+main p {
+    color: #b2bfd1;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Statistics Section */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #10243e;
+    border-bottom: 1px solid #30425c;
+}
+
+.stat {
+    text-align: center;
+    padding: 25px 10px;
+    border-right: 1px solid #30425c;
+}
+
+.stat h3 {
+    font-size: 36px;
+    margin: 0;
+    color: white;
+}
+
+.stat p {
+    color: #9db3cc;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+/* Historical Timeline */
+.timeline {
+    border-left: 3px solid #D50A0A;
+    padding-left: 30px;
+    margin: 35px 10px;
+}
+
+.timeline article {
+    position: relative;
+    background: linear-gradient(120deg, #203650, #111e30);
+    border: 1px solid #30425c;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0.3s;
+}
+
+.timeline article::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 25px;
+    width: 14px;
+    height: 14px;
+    background-color: #D50A0A;
+    border: 3px solid white;
+    border-radius: 50%;
+}
+
+.timeline article:hover {
+    transform: translateX(8px);
+}
+
+.timeline h3 {
+    color: #ff6262;
+    font-size: 22px;
+    margin-top: 0;
+}
+
+/* Football Canvas */
+canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    background-color: #276B38;
+    border: 4px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Animation Controls */
+.controls {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    background: linear-gradient(135deg, #D50A0A, #990000);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 14px 28px;
+    margin: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #013369;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Video Styling */
+video,
+iframe {
+    display: block;
+    max-width: 100%;
+    margin: 25px auto;
+    border: 2px solid #30425c;
+    border-radius: 8px;
+}
+
+/* Website Footer */
+footer {
+    background-color: #07111f;
+    color: #8393a9;
+    text-align: center;
+    padding: 30px 15px;
+    border-top: 3px solid #D50A0A;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Mobile Device Styling */
+@media screen and (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    header p {
+        letter-spacing: 2px;
+    }
+
+    nav a {
+        padding: 15px 18px;
+        font-size: 12px;
+    }
+
+    .banner {
+        padding: 75px 15px;
+    }
+
+    .banner h2 {
+        font-size: 30px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    main section {
+        padding: 20px;
+    }
+
+    .stat h3 {
+        font-size: 26px;
+    }
+
+    .stat p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+
+    /* Explore Navigation Buttons */
+    .explore-btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #D50A0A, #990000);
+        color: white;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: 14px;
+        letter-spacing: 1px;
+        padding: 14px 25px;
+        margin: 10px 5px;
+        border-radius: 5px;
+        transition: all 0.3s ease;
+    }
+
+    .explore-btn:hover {
+        background: #013369;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    #animatedText {
+        transition: opacity 0.6s ease-in-out;
+    }
+
+    /* About Page Timeline Animation */
+    .timeline article {
+        opacity: 0;
+        transform: translateX(40px);
+        transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    /* Reveal Timeline Event */
+    .timeline article.visible {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    /* Timeline Hover Effect */
+    .timeline article.visible:hover {
+        transform: translateX(8px);
+    }
+
+}
